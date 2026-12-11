@@ -12,7 +12,7 @@ def driver():
 
     driver = webdriver.Edge(options=options)
 
-    driver.implicitly_wait(5)
+    driver.implicitly_wait(0)
 
     yield driver
 

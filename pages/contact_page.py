@@ -10,7 +10,9 @@ class ContactPage:
     CONTACT_MODAL = (By.ID, "exampleModal")
 
     EMAIL = (By.ID, "recipient-email")
+
     NAME = (By.ID, "recipient-name")
+
     MESSAGE = (By.ID, "message-text")
 
     SEND_BUTTON = (
@@ -19,8 +21,9 @@ class ContactPage:
     )
 
     def __init__(self, driver):
+
         self.driver = driver
-        self.wait = WebDriverWait(driver, 15)
+        self.wait = WebDriverWait(driver, 20)
 
     def open_contact(self):
 
@@ -64,6 +67,7 @@ class ContactPage:
         )
 
         alert_text = alert.text
+
         alert.accept()
 
         self.wait.until(
